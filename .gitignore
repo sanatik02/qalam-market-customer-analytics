@@ -1,0 +1,6 @@
+.env
+.env.*
+*.log
+.pgadmin/
+.DS_Store
+Thumbs.db
